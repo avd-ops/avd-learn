@@ -1,3 +1,6 @@
+> **Status: Parked / Retired**
+> This repository is parked/retired per [avd-ops decision 0034](https://avd-ops.dev/docs/decisions/0034-consolidate-control-planes-and-park-layers.html). Documentation and standards live at [avd-ops.dev](https://avd-ops.dev/).
+
 # avd-learn
 
 Ground-up Azure Virtual Desktop (AVD) foundations, structured dataset, and interactive teaching CLI—built to teach the concepts captured in `avd-assess` and `avd-second-brain` from scratch, and mapped to **AZ-104** and **AZ-140** exam objectives.
